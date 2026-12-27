@@ -1,0 +1,30 @@
+HOW TO INSTALL THE FREE SKILL
+=============================
+
+It takes 1 minute. It's free.
+
+STEP 1 - Turn this on first (only once)
+  Open Claude -> Settings -> Capabilities
+  Turn ON "Create and edit files"
+  (skills don't work without it)
+
+STEP 2 - Install the skill
+  1. Download the skill file (.zip). Don't unzip it.
+  2. Open Claude (desktop app or claude.ai) and start a NEW chat
+  3. Drag the .zip file into the chat
+  4. Type:  install this skill
+  5. Claude shows a skill card -> click SAVE
+
+STEP 3 - Check it
+  Go to Settings -> Plugins -> Skills tab
+  You should see the skill there and it should be ON
+
+STEP 4 - Use it
+  Start a new chat and type: /  make me a roblox story
+
+Doesn't work?
+  - Use the desktop app or claude.ai, not the phone app
+  - Make sure "Create and edit files" is ON (Step 1)
+  - Ask in the Discord, I'll help you
+
+All my skills are free. Always.
